@@ -45,6 +45,8 @@ Once again, isLarger is a similar story. Equivalence is easy to test as values a
 
 
 ### Filip:
-Once Bernard finished off the RandomNumberGenerator, I started looking into how we could use it to semi automate the unit tests so that our equivalence testing wouldn’t be too weak.  I wrote a made a version of the readInLadder unit test that could read in its inputs as strings from the generator’s output file.  This will allow us to easily and quickly run multiple equivalence tests.
+Once Bernard created additional functionality for the RandomNumberGenerator, I started looking into how we could use it to automate the unit tests so that we would get close to strong equivalence testing, ie the Cartesian Product of test cases.  I wrote a made a version of the readInLadder unit test that could read in its inputs as strings from the generator’s output file.  This will allow us to easily and quickly run multiple equivalence tests. In addition I have modified the program Decision Table:
 
-I also went through all the lecture material and made a plan of what we have left to do and a list of a couple topics that we should keep in mind for the presentation.  This will help focus us in our meeting tomorrow, to make sure that the entire group is on the same page and happy with our progress.
+![Decision Tables](https://drive.google.com/file/d/0BwYru7g0OtaeOVFPcXBDYi01Rnc/view?usp=sharing)
+
+I also went through all the lecture material and made a plan of what we have left to do and a list of a couple topics that we should keep in mind for the presentation. This will help focus us in our meeting tomorrow, to make sure that the entire group is on the same page and happy with our progress.
