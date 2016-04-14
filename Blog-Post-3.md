@@ -13,8 +13,8 @@ Program Flow Chart
 ![Program Flow chart](http://i.imgur.com/RRFS1cj.png)
 
 Having done this, I modified a previously done Prolog project to find all possible routes give a list of roads, as well as the shortest one. This mapped perfectly onto what I was trying to achieve here so it had saved me some work. All I had to do was input the connections between nodes and adjust some of the pl "facts" so when working the route out it would allow looping at least once. 
-![Prolog Path Results](http://i.imgur.com/RRFS1cj.png)
 
+[https://github.com/CillianM/Software-Testing-Assignment/blob/master/ProgramFlow.pl](Prolog results)
 Some of the initial results are attached through the above url as well as the source, with explanations. 
 
 The next step for me is to convert this flow chart into a DDPATH chart and then reduce that to its simplest form,  after which I'll choose my test cases to make sure every possible "logical" statement/path is taken and executed. I will hold off until we are happy with our test cases for unit testing. 
