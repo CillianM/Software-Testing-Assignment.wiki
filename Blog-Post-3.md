@@ -6,13 +6,14 @@ at the program could understand the flow.
 
 Logical breakdown of the code
 
-http://i.imgur.com/73VokDT.png
+![Logical Breakdown](http://i.imgur.com/73VokDT.png)
 
 Program Flow Chart
-http://i.imgur.com/RRFS1cj.png
+
+![Program Flow chart](http://i.imgur.com/RRFS1cj.png)
 
 Having done this, I modified a previously done Prolog project to find all possible routes give a list of roads, as well as the shortest one. This mapped perfectly onto what I was trying to achieve here so it had saved me some work. All I had to do was input the connections between nodes and adjust some of the pl "facts" so when working the route out it would allow looping at least once. 
-https://github.com/CillianM/Software-Testing-Assignment/blob/master/ProgramFlow.pl
+[http://i.imgur.com/RRFS1cj.png](Prolog Program flow paths)
 
 Some of the initial results are attached through the above url as well as the source, with explanations. 
 
