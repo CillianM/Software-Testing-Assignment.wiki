@@ -19,3 +19,9 @@ With those Integration tests out of the way, the final Integration test was to s
 Picking up where I finished last, I simplified the program flow chart down to a DD-path graph, and updated our prolog pathfinding program to use the newly named routes. Then writing a new stub for the purpose of testing the actual paths taken as the program executes. After running a few preliminary tests using the stub showed a few paths that I had missed when drawing the graphs out, so I was then able to update the graphs and the prolog fact base to correct this oversight. 
 
 Next on the list to reproduce the prolog predicted paths by choosing appropriate values and make sure that the output is still correct.
+
+### Filip:
+I have completed the slideshow for the project presentation by condensing all the work we have done into four main slides. They will cover material from ranging from test planning to project workload designation within the group. In order to cover all topics within the time constraint of the presentation, some of the slides will link to files/charts related to the topic being covered.
+
+Finally, we will practice delivering the presentation on the 20/04/16 as well as ensuring that the laptop we are using has no connectivity issues with the projector.
+
