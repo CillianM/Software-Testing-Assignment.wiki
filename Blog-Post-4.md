@@ -25,7 +25,7 @@ I have made an Integration Testing diagram, which outlines the relationship betw
 
 ![Integration Testing Diagram](http://i.imgur.com/5w2pAKb.png)
 
-I have also completed the slideshow for the project presentation by condensing all the work we have done into four main slides. They will cover material from ranging from test planning to project workload designation within the group. In order to cover all topics within the time constraint of the presentation, some of the slides will link to files/charts related to the topic being covered.
+I have also worked on the slideshow for the project presentation by condensing all the work we have done into four main slides. They will cover material from ranging from test planning to project workload designation within the group. In order to cover all topics within the time constraint of the presentation, some of the slides will link to files/charts related to the topic being covered.
 
 Finally, we will practice delivering the presentation on the 20/04/16 as well as ensuring that the laptop we are using has no connectivity issues with the projector.
 
